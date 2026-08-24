@@ -30,7 +30,8 @@ export const metadata: Metadata = {
     "Portfolio d'Emmanuel Poulin, développeur junior React, React Native, Node.js et MongoDB. Reconversion après 30 ans d'enseignement en lycée, matières sciences physiques puis spécialité NSI.",
   openGraph: {
     title: "Emmanuel Poulin — Développeur Fullstack JavaScript",
-    description: "React · React Native · Node.js · MongoDB",
+    description:
+      "Développeur web et mobile fullstack JavaScript, junior. React, React Native, Node.js et MongoDB — après 30 ans d'enseignement en sciences physiques et NSI.",
     url: "https://portfolio-sooty-five-46.vercel.app",
     siteName: "Emmanuel Poulin",
     locale: "fr_FR",
