@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://portfolio-sooty-five-46.vercel.app"),
   title: "Emmanuel Poulin — Développeur Web & Mobile Fullstack JavaScript",
   description:
-    "Portfolio d'Emmanuel Poulin, développeur junior React, React Native, Node.js et MongoDB. Reconversion après 30 ans d'enseignement en sciences et NSI.",
+    "Portfolio d'Emmanuel Poulin, développeur junior React, React Native, Node.js et MongoDB. Reconversion après 30 ans d'enseignement en lycée, matières sciences physiques puis spécialité NSI.",
   openGraph: {
     title: "Emmanuel Poulin — Développeur Fullstack JavaScript",
     description: "React · React Native · Node.js · MongoDB",
