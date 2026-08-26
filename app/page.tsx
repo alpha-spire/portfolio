@@ -1,4 +1,13 @@
+import Screenshots from "../components/Screenshots";
+import Image from "next/image";
+
 export default function Home() {
+    const shots = [
+        { src: "/c1.png", alt: "Écran de connexion de Party" },
+        { src: "/c2.png", alt: "Écran d'accueil des discussions de Party" },
+        { src: "/c3.png", alt: "Écran de création d'un évènement" },
+    ];
+
     return (
         <main className="min-h-screen bg-gray-950 text-white">
             {/* HERO */}
@@ -29,18 +38,50 @@ export default function Home() {
                 </div>
             </section>
 
+            {/* À PROPOS */}
+            <section
+                id="apropos"
+                className="px-6 py-12 max-w-4xl mx-auto"
+            >
+                <h2 className="text-2xl font-bold mb-10">A propos</h2>
+                <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6">
+                    <p className="text-gray-400 max-w-xl">
+                        Trente ans à enseigner les sciences physiques, et,
+                        depuis 2017, l&apos;informatique : algorithmique,
+                        Python, structures de données, bases de données.
+                        Expliquer une notion difficile jusqu&apos;à ce
+                        qu&apos;elle soit comprise, c&apos;est mon métier
+                        quotidien — et c&apos;est une compétence qui sert autant
+                        en revue de code qu&apos;en classe. En 2025, j&apos;ai
+                        complété ce socle par la formation Concepteur
+                        Développeur d&apos;Applications à La Capsule : React,
+                        React Native, Node.js, MongoDB. Je veux aujourd&apos;hui
+                        passer de l&apos;explication du code à son écriture, au
+                        sein d&apos;une équipe.
+                    </p>
+                    <Image
+                        src="/portrait_red.jpg"
+                        alt="portrait d'Emmanuel Poulin"
+                        width={120}
+                        height={120}
+                        className="w-32 h-32 shrink-0 object-cover rounded-full "
+                    />
+                </div>
+            </section>
+
             {/* PROJETS */}
             <section id="projets" className="py-12 px-6 max-w-4xl mx-auto">
                 <h2 className="text-2xl font-bold mb-10">Projets</h2>
                 <div className="bg-gray-900 rounded-xl p-6 border border-gray-800">
                     <h3 className="text-xl font-bold mb-2">Party</h3>
                     <p className="text-gray-400 mb-4">
-                        Application mobile de partage de photos d&apos;événements.
-                        Les participants centralisent leurs photos en temps
-                        réel. Refonte complète post-formation : architecture,
-                        hooks personnalisés, typage strict TypeScript, système
-                        d&apos;amis.
+                        Application mobile de partage de photos
+                        d&apos;événements. Les participants centralisent leurs
+                        photos en temps réel. Refonte complète post-formation :
+                        architecture, hooks personnalisés, typage strict
+                        TypeScript, système d&apos;amis.
                     </p>
+                    <Screenshots shots={shots} />
                     <div className="flex flex-wrap gap-2 mb-6">
                         {[
                             "React Native",
@@ -146,7 +187,8 @@ export default function Home() {
                 <h2 className="text-2xl font-bold mb-10">Contact</h2>
                 <div className="bg-gray-900 rounded-xl p-6 border border-gray-800">
                     <p className="text-gray-400 mb-8">
-                        Disponible pour un stage ou un poste à temps partiel. N&apos;hésitez pas à me contacter.
+                        Disponible pour un stage ou un poste à temps partiel.
+                        N&apos;hésitez pas à me contacter.
                     </p>
                     <div className="flex flex-col gap-4">
                         <a
