@@ -43,7 +43,7 @@ export default function Home() {
                 id="apropos"
                 className="px-6 py-12 max-w-4xl mx-auto"
             >
-                <h2 className="text-2xl font-bold mb-10">A propos</h2>
+                <h2 className="text-2xl font-bold mb-10">À propos</h2>
                 <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6">
                     <p className="text-gray-400 max-w-xl">
                         Trente ans à enseigner les sciences physiques, et,

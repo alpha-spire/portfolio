@@ -14,7 +14,7 @@ export default function Screenshots({ shots }: { shots: Shot[] }) {
                     key={e.src}
                     alt={e.alt}
                     width={587}
-                    height={587}
+                    height={1283}
                     className="w-full h-auto rounded-lg"
                 />
             ))}
