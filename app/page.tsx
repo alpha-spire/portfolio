@@ -1,11 +1,32 @@
-import Screenshots from "../components/Screenshots";
 import Image from "next/image";
+import Projet from "@/components/Projet";
 
 export default function Home() {
-    const shots = [
-        { src: "/c1.png", alt: "Écran de connexion de Party" },
-        { src: "/c2.png", alt: "Écran d'accueil des discussions de Party" },
-        { src: "/c3.png", alt: "Écran de création d'un évènement" },
+    const projets = [
+        {
+            titre: "Party",
+            description:
+                "Application mobile de partage de photos d'événements. Les participants centralisent leurs photos en temps réel. Refonte complète post-formation : architecture, hooks personnalisés, typage strict TypeScript, système d'amis.",
+            technos: [
+                "React Native",
+                "TypeScript",
+                "Redux Toolkit",
+                "Node.js",
+                "Express",
+                "MongoDB",
+                "Cloudinary",
+            ],
+            demoUrl: "https://youtube.com/shorts/GYn7BHEvrFg?feature=share",
+            repoUrl: "https://github.com/alpha-spire/NewParty",
+            shots: [
+                { src: "/c1.png", alt: "Écran de connexion de Party" },
+                {
+                    src: "/c2.png",
+                    alt: "Écran d'accueil des discussions de Party",
+                },
+                { src: "/c3.png", alt: "Écran de création d'un évènement" },
+            ],
+        },
     ];
 
     return (
@@ -39,10 +60,7 @@ export default function Home() {
             </section>
 
             {/* À PROPOS */}
-            <section
-                id="apropos"
-                className="px-6 py-12 max-w-4xl mx-auto"
-            >
+            <section id="apropos" className="px-6 py-12 max-w-4xl mx-auto">
                 <h2 className="text-2xl font-bold mb-10">À propos</h2>
                 <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6">
                     <p className="text-gray-400 max-w-xl">
@@ -72,53 +90,9 @@ export default function Home() {
             {/* PROJETS */}
             <section id="projets" className="py-12 px-6 max-w-4xl mx-auto">
                 <h2 className="text-2xl font-bold mb-10">Projets</h2>
-                <div className="bg-gray-900 rounded-xl p-6 border border-gray-800">
-                    <h3 className="text-xl font-bold mb-2">Party</h3>
-                    <p className="text-gray-400 mb-4">
-                        Application mobile de partage de photos
-                        d&apos;événements. Les participants centralisent leurs
-                        photos en temps réel. Refonte complète post-formation :
-                        architecture, hooks personnalisés, typage strict
-                        TypeScript, système d&apos;amis.
-                    </p>
-                    <Screenshots shots={shots} />
-                    <div className="flex flex-wrap gap-2 mb-6">
-                        {[
-                            "React Native",
-                            "TypeScript",
-                            "Redux Toolkit",
-                            "Node.js",
-                            "Express",
-                            "MongoDB",
-                            "Cloudinary",
-                        ].map((tech) => (
-                            <span
-                                key={tech}
-                                className="px-3 py-1 bg-blue-900 text-blue-300 rounded-full text-sm"
-                            >
-                                {tech}
-                            </span>
-                        ))}
-                    </div>
-                    <div className="flex gap-4">
-                        <a
-                            href="https://youtube.com/shorts/GYn7BHEvrFg?feature=share"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="px-4 py-2 bg-blue-600 hover:bg-blue-500 rounded-lg transition text-sm"
-                        >
-                            ▶ Démo vidéo
-                        </a>
-                        <a
-                            href="https://github.com/alpha-spire/NewParty"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="px-4 py-2 border border-gray-600 hover:border-gray-400 rounded-lg transition text-sm"
-                        >
-                            GitHub
-                        </a>
-                    </div>
-                </div>
+                {projets.map((projet) => (
+                    <Projet key={projet.titre} {...projet} />
+                ))}
             </section>
 
             {/* STACK */}
