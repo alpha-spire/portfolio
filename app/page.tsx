@@ -166,20 +166,26 @@ export default function Home() {
                     </p>
                     <div className="flex flex-col gap-4">
                         <a
-                            href="mailto:plemel61p2@free.fr"
+                            href="mailto:emmanuel.poulin@free.fr"
                             className="flex items-center gap-3 text-gray-300 hover:text-white transition"
                         >
-                            <span className="text-blue-400">✉</span>{" "}
+                            <span className="text-blue-400" aria-hidden="true">✉</span>
                             emmanuel.poulin@free.fr
                         </a>
-                        <a href="/cv-emmanuel-poulin.pdf" target="_blank" rel="noopener noreferrer">📃 Mon CV (PDF)</a>
+                        <a
+                            href="/cv-emmanuel-poulin.pdf"
+                            target="_blank"
+                            className="flex items-center gap-3 text-gray-300 hover:text-white transition"
+                        >
+                            <span className="text-blue-400" aria-hidden="true">⤓</span> Mon CV (PDF)
+                        </a>
                         <a
                             href="https://www.linkedin.com/in/emmanuel-poulin-737542384/"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="flex items-center gap-3 text-gray-300 hover:text-white transition"
                         >
-                            <span className="text-blue-400">in</span> LinkedIn
+                            <span className="text-blue-400" aria-hidden="true">in</span> LinkedIn
                         </a>
                         <a
                             href="https://github.com/alpha-spire"
@@ -187,7 +193,7 @@ export default function Home() {
                             rel="noopener noreferrer"
                             className="flex items-center gap-3 text-gray-300 hover:text-white transition"
                         >
-                            <span className="text-blue-400">⌥</span> GitHub
+                            <span className="text-blue-400" aria-hidden="true">⌥</span> GitHub
                         </a>
                     </div>
                 </div>
