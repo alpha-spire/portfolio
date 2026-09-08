@@ -161,15 +161,18 @@ export default function Home() {
                 <h2 className="text-2xl font-bold mb-10">Contact</h2>
                 <div className="bg-gray-900 rounded-xl p-6 border border-gray-800">
                     <p className="text-gray-400 mb-8">
-                        Disponible pour un stage ou un poste à temps partiel.
-                        N&apos;hésitez pas à me contacter.
+                        Je veux aujourd&apos;hui passer de l&apos;explication du
+                        code à son écriture, au sein d&apos;une équipe.
+                        Écrivez-moi — je réponds à tout le monde.
                     </p>
                     <div className="flex flex-col gap-4">
                         <a
                             href="mailto:emmanuel.poulin@free.fr"
                             className="flex items-center gap-3 text-gray-300 hover:text-white transition"
                         >
-                            <span className="text-blue-400" aria-hidden="true">✉</span>
+                            <span className="text-blue-400" aria-hidden="true">
+                                ✉
+                            </span>
                             emmanuel.poulin@free.fr
                         </a>
                         <a
@@ -177,7 +180,10 @@ export default function Home() {
                             target="_blank"
                             className="flex items-center gap-3 text-gray-300 hover:text-white transition"
                         >
-                            <span className="text-blue-400" aria-hidden="true">⤓</span> Mon CV (PDF)
+                            <span className="text-blue-400" aria-hidden="true">
+                                ⤓
+                            </span>{" "}
+                            CV (PDF)
                         </a>
                         <a
                             href="https://www.linkedin.com/in/emmanuel-poulin-737542384/"
@@ -185,7 +191,10 @@ export default function Home() {
                             rel="noopener noreferrer"
                             className="flex items-center gap-3 text-gray-300 hover:text-white transition"
                         >
-                            <span className="text-blue-400" aria-hidden="true">in</span> LinkedIn
+                            <span className="text-blue-400" aria-hidden="true">
+                                in
+                            </span>{" "}
+                            LinkedIn
                         </a>
                         <a
                             href="https://github.com/alpha-spire"
@@ -193,7 +202,10 @@ export default function Home() {
                             rel="noopener noreferrer"
                             className="flex items-center gap-3 text-gray-300 hover:text-white transition"
                         >
-                            <span className="text-blue-400" aria-hidden="true">⌥</span> GitHub
+                            <span className="text-blue-400" aria-hidden="true">
+                                ⌥
+                            </span>{" "}
+                            GitHub
                         </a>
                     </div>
                 </div>
