@@ -170,8 +170,9 @@ export default function Home() {
                             className="flex items-center gap-3 text-gray-300 hover:text-white transition"
                         >
                             <span className="text-blue-400">✉</span>{" "}
-                            plemel61p2@free.fr
+                            emmanuel.poulin@free.fr
                         </a>
+                        <a href="/cv-emmanuel-poulin.pdf" target="_blank" rel="noopener noreferrer">📃 Mon CV (PDF)</a>
                         <a
                             href="https://www.linkedin.com/in/emmanuel-poulin-737542384/"
                             target="_blank"
