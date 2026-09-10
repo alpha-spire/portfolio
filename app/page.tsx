@@ -18,6 +18,7 @@ export default function Home() {
             ],
             demoUrl: "https://youtube.com/shorts/GYn7BHEvrFg?feature=share",
             repoUrl: "https://github.com/alpha-spire/NewParty",
+            apkUrl: "https://github.com/alpha-spire/NewParty/releases/download/v1.0.0/party-v1.0.0.apk",
             shots: [
                 { src: "/c1.png", alt: "Écran de connexion de Party" },
                 {

@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio — Emmanuel Poulin
 
-## Getting Started
+Portfolio personnel de développeur web et mobile fullstack JavaScript.
 
-First, run the development server:
+**→ [portfolio-sooty-five-46.vercel.app](https://portfolio-sooty-five-46.vercel.app)**
+
+---
+
+## Stack
+
+- **Next.js 16** (App Router) et **React 19**
+- **TypeScript** en mode strict
+- **Tailwind CSS 4**
+- Déploiement continu sur **Vercel** à chaque `push`
+
+## Ce que contient le projet
+
+**Composants typés et réutilisables.** `Projet` et `Screenshots` sont alimentés par un tableau de données : ajouter un projet ne demande aucune modification du rendu. Les liens facultatifs — démo, dépôt, APK — s'affichent en rendu conditionnel selon ce que le projet possède.
+
+**Galerie cliquable.** Les captures d'écran s'ouvrent en plein écran sur fond assombri. Composant client, état React, fermeture au clic, navigation et activation au clavier.
+
+**Images optimisées** via `next/image` : redimensionnement automatique, formats modernes, et réservation de l'espace avant chargement pour éviter les décalages de mise en page.
+
+**Métadonnées complètes** — titre, description, Open Graph et image d'aperçu 1200 × 630 pour les partages sur les réseaux sociaux.
+
+**Responsive** conçu mobile d'abord.
+
+## Qualité
+
+Mesures Lighthouse, profil mobile :
+
+| Performance | Accessibilité | Bonnes pratiques | SEO |
+|:---:|:---:|:---:|:---:|
+| 85 | 100 | 100 | 100 |
+
+## Lancer en local
 
 ```bash
+git clone https://github.com/alpha-spire/portfolio.git
+cd portfolio
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Le site est alors accessible sur `http://localhost:3000`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+app/          layout, page et métadonnées (App Router)
+components/   composants réutilisables
+public/       images, CV, favicon, image Open Graph
+```
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## À propos
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Développeur web et mobile fullstack JavaScript, en reconversion après une carrière dans l'enseignement des sciences physiques puis de la spécialité NSI.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [CV (PDF)](https://portfolio-sooty-five-46.vercel.app/cv-emmanuel-poulin.pdf)
+- [LinkedIn](https://www.linkedin.com/in/emmanuel-poulin-737542384/)

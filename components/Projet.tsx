@@ -6,11 +6,12 @@ type ProjetProps = {
     technos: string[];
     demoUrl?: string; // le ? rend la prop facultative
     repoUrl?: string;
+    apkUrl?: string;
     shots: Shot[];
 };
 
 export default function Projet(props: ProjetProps) {
-    const { titre, description, technos, demoUrl, repoUrl, shots } = props;
+    const { titre, description, technos, demoUrl, repoUrl, apkUrl, shots } = props;
 
     return (
         <div className="bg-gray-900 rounded-xl p-6 border border-gray-800">
@@ -46,6 +47,16 @@ export default function Projet(props: ProjetProps) {
                         className="px-4 py-2 border border-gray-600 hover:border-gray-400 rounded-lg transition text-sm"
                     >
                         GitHub
+                    </a>
+                )}
+                {apkUrl && (
+                    <a
+                        href={apkUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-4 py-2 border border-gray-600 hover:border-gray-400 rounded-lg transition text-sm"
+                    >
+                        Télecharger pour Android
                     </a>
                 )}
             </div>
